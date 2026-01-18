@@ -1,0 +1,44 @@
+# .gitignore - Terraform + Oracle Cloud (OCI) helpers
+# Ignore Terraform local state, caches, credentials and editor files
+
+# Terraform directories and lock
+**/.terraform/
+.terraform.lock.hcl
+
+# Terraform state files and backups
+*.tfstate
+*.tfstate.*
+terraform.tfstate
+terraform.tfstate.backup
+
+# Crash logs and plan files
+crash.log*
+*.tfplan
+
+# Override files
+override.tf
+override.tf.json
+*_override.tf
+*_override.tf.json
+
+# Sensitive variable files
+terraform.tfvars
+terraform.tfvars.json
+.env
+
+# OCI / API keys and pem files
+oci_api_key.pem
+*.pem
+
+# Local CLI or config files
+.terraformrc
+terraform.rc
+
+# Editor and OS files
+.vscode/
+.idea/
+*.swp
+.DS_Store
+
+# Logs
+*.log
